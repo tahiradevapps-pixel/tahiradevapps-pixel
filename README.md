@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:02569B,55:13B9FD,100:7C4DFF&text=Tahira%20Bibi&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Flutter%20Developer%20%7C%20Building%20clean%2C%20useful%20mobile%20apps&descAlignY=58&descSize=17" width="100%" alt="Tahira Bibi — Flutter Developer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:02569B,55:13B9FD,100:7C4DFF&text=Tahira%20Bibi&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Flutter%20%26%20Android%20Developer%20%7C%20Building%20clean%2C%20useful%20mobile%20apps&descAlignY=58&descSize=17" width="100%" alt="Tahira Bibi — Flutter and Android Developer" />
 
 <br />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=2600&pause=900&color=02569B&center=true&vCenter=true&width=620&lines=Flutter+%26+Dart+Developer;Firebase+%7C+REST+APIs+%7C+State+Management;Turning+ideas+into+polished+mobile+apps" alt="Flutter and Dart Developer" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=2600&pause=900&color=02569B&center=true&vCenter=true&width=680&lines=Flutter+%26+Dart+Developer;Native+Android+Developer+%7C+Kotlin+%26+Android+Studio;Firebase+%7C+REST+APIs+%7C+State+Management;Turning+ideas+into+polished+mobile+apps" alt="Flutter and Android Developer" />
 
 <br /><br />
 
@@ -23,14 +23,52 @@
 
 ## 👋 About Me
 
-I am a **Flutter Developer** from Rawalpindi, Pakistan, with a **BS in Mathematics** from Government College & University Faisalabad. I build clean, responsive and user-friendly mobile applications for Android and iOS.
+I am a **Flutter & Android Developer** from Rawalpindi, Pakistan, with a **BS in Mathematics** from Government College & University Faisalabad. I build clean, responsive and user-friendly mobile applications — cross-platform apps with **Flutter** and native Android apps with **Kotlin and Android Studio**.
 
-My work focuses on practical products — learning apps, productivity tools, trackers and polished UI experiences — using **Dart, Firebase, REST APIs** and modern state-management patterns.
+My work focuses on practical products — learning apps, productivity tools, trackers and polished UI experiences — using **Dart, Kotlin, Firebase, REST APIs** and modern state-management patterns.
 
-- 💼 Open to **Flutter Developer opportunities** and freelance mobile-app projects
+- 💼 Open to **Flutter & Android Developer opportunities** and freelance mobile-app projects
+- 📱 I build new mobile apps and customise, rebrand and improve existing Android projects
 - 🌱 Currently strengthening my skills in app architecture, Firebase and native Android development
 - 🧩 Interested in education technology, productivity tools and useful everyday apps
 - 📫 Reach me at **[tahira.devapps@gmail.com](mailto:tahira.devapps@gmail.com)**
+
+---
+
+## 🤖 Android Development
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin" />
+<img src="https://img.shields.io/badge/Android%20Studio-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=white" alt="Android Studio" />
+<img src="https://img.shields.io/badge/Android%20SDK-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Android SDK" />
+<img src="https://img.shields.io/badge/XML%20Layouts-FF6F00?style=for-the-badge" alt="XML Layouts" />
+<img src="https://img.shields.io/badge/Gradle-02303A?style=for-the-badge&logo=gradle&logoColor=white" alt="Gradle" />
+<img src="https://img.shields.io/badge/Material%20Design-757575?style=for-the-badge&logo=materialdesign&logoColor=white" alt="Material Design" />
+
+</div>
+
+<br />
+
+- **Native Android apps** built in Android Studio with Kotlin
+- **Modern Android UI** with XML layouts and Material Design
+- **Activities, Fragments, Intents and RecyclerView** for smooth app navigation and lists
+- **Firebase and REST API integration** for real, data-driven apps
+- **Existing Android project customisation** — app name, package name, icon, colours, themes and branding
+- **Debugging, device testing and APK/AAB builds** ready for delivery
+
+---
+
+## 💼 What I Can Build for You
+
+| Service | Details |
+| --- | --- |
+| **Flutter App Development** | Complete Android & iOS apps from idea to polished product |
+| **Native Android Development** | Kotlin apps built in Android Studio |
+| **Android App Customisation** | Rebranding, package/icon/theme changes and feature updates |
+| **Firebase & API Integration** | Authentication, database, storage and REST APIs |
+| **UI Development** | Clean, responsive screens from a design or reference app |
+| **Bug Fixing & Improvements** | Fixing issues and improving existing Flutter or Android projects |
 
 ---
 
