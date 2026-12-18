@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:02569B,55:13B9FD,100:7C4DFF&text=Tahira%20Bibi&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Flutter%20%26%20Android%20Developer%20%7C%20Building%20clean%2C%20useful%20mobile%20apps&descAlignY=58&descSize=17" width="100%" alt="Tahira Bibi — Flutter and Android Developer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:02569B,55:13B9FD,100:7C4DFF&text=Tahira%20Bibi&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Flutter%20%2B%20Android%20Developer%20%7C%20Building%20clean%2C%20useful%20mobile%20apps&descAlignY=58&descSize=17" width="100%" alt="Tahira Bibi — Flutter and Android Developer" />
 
 <br />
 
